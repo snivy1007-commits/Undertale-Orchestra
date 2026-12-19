@@ -1,0 +1,379 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #100d18;
+    background-image:
+        linear-gradient(#e8c84a 0 0),
+        linear-gradient(#d3c8df 0 0),
+        linear-gradient(#e8c84a 0 0),
+        linear-gradient(#d3c8df 0 0),
+        linear-gradient(#8055a6 0 0),
+        linear-gradient(#e8c84a 0 0),
+        linear-gradient(#d3c8df 0 0),
+        linear-gradient(#e8c84a 0 0),
+        linear-gradient(#8055a6 0 0),
+        linear-gradient(#d3c8df 0 0),
+        linear-gradient(#e8c84a 0 0),
+        linear-gradient(#d3c8df 0 0),
+        linear-gradient(#e8c84a 0 0),
+        linear-gradient(#8055a6 0 0),
+        linear-gradient(#d3c8df 0 0),
+        linear-gradient(#e8c84a 0 0);
+    background-position:
+        7% 15%, 18% 38%, 34% 9%, 47% 29%,
+        61% 12%, 76% 34%, 92% 18%, 11% 72%,
+        27% 84%, 43% 63%, 56% 91%, 69% 71%,
+        83% 88%, 96% 59%, 3% 48%, 52% 47%;
+    background-size:
+        3px 3px, 2px 2px, 3px 3px, 2px 2px,
+        2px 2px, 3px 3px, 2px 2px, 3px 3px,
+        2px 2px, 2px 2px, 3px 3px, 2px 2px,
+        3px 3px, 2px 2px, 2px 2px, 3px 3px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #f3eff8;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.encabezado {
+    padding: 38px 20px 30px;
+    background-color: #1b1428;
+    text-align: center;
+    border-bottom: 3px solid #e8c84a;
+}
+
+.etiqueta {
+    margin: 0 0 10px;
+    color: #e8c84a;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 0;
+    color: #f3eff8;
+    font-size: 48px;
+    line-height: 1.15;
+}
+
+h1 span {
+    color: #e8c84a;
+    font-size: 25px;
+    letter-spacing: 5px;
+}
+
+.introduccion {
+    margin: 16px 0 24px;
+    color: #d3c8df;
+}
+
+.navegacion a {
+    margin: 0 14px;
+    color: #f3eff8;
+    text-decoration: none;
+}
+
+.navegacion a:hover {
+    color: #e8c84a;
+}
+
+main {
+    max-width: 900px;
+    width: 95%;
+    margin: 0 auto;
+}
+
+.presentacion {
+    margin: 34px 0;
+    padding: 40px;
+    background-color: #261b38;
+    border: 1px solid #49345f;
+    text-align: center;
+}
+
+.presentacion h2,
+.seccion h2,
+.cierre h2 {
+    margin: 0 0 16px;
+    color: #e8c84a;
+    font-size: 30px;
+}
+
+.presentacion p:not(.etiqueta) {
+    max-width: 720px;
+    margin: 0 auto 22px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 11px 24px;
+    background-color: #e8c84a;
+    color: #17111f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.boton:hover {
+    background-color: #f5dc72;
+}
+
+.seccion {
+    margin: 34px 0;
+    padding: 28px 32px;
+    background-color: #171321;
+    border-left: 4px solid #8055a6;
+}
+
+.seccion p {
+    margin: 0;
+    color: #d3c8df;
+}
+
+.galeria {
+    display: flex;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.galeria figure,
+.teatro figure {
+    margin: 0;
+}
+
+.galeria figure {
+    flex: 1;
+    padding: 12px;
+    background-color: #241a32;
+    border: 1px solid #49345f;
+}
+
+.galeria img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background-color: #100d18;
+}
+
+figure figcaption {
+    margin-top: 8px;
+    color: #d3c8df;
+    font-size: 13px;
+}
+
+figcaption a {
+    color: #e8c84a;
+}
+
+.teatro img {
+    display: block;
+    width: 100%;
+    max-height: 480px;
+    margin-top: 18px;
+    object-fit: contain;
+    background-color: #100d18;
+}
+
+.detalles-programa {
+    display: flex;
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.tarjeta {
+    flex: 1;
+    padding: 20px;
+    background-color: #241a32;
+    border: 1px solid #49345f;
+}
+
+.tarjeta h3 {
+    margin: 0 0 10px;
+    color: #e8c84a;
+    font-size: 20px;
+}
+
+.tarjeta p {
+    font-size: 16px;
+}
+
+.boleto {
+    text-align: center;
+}
+
+.boleto .precio {
+    margin: 18px 0;
+    color: #e8c84a;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.precio span {
+    font-size: 15px;
+}
+
+.nota-compra {
+    margin-top: 24px !important;
+    color: #d3c8df;
+    font-size: 14px;
+}
+
+.momentos-portada {
+    margin: 34px 0;
+    overflow: hidden;
+    background-color: #171321;
+    border: 1px solid #49345f;
+}
+
+.momentos-portada img {
+    display: block;
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    object-position: center 62%;
+    background-color: #08070c;
+}
+
+.momentos-portada figcaption {
+    padding: 10px 16px;
+    color: #d3c8df;
+    font-size: 13px;
+}
+
+.multimedia-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.multimedia-card {
+    min-width: 0;
+}
+
+.multimedia-card h3 {
+    margin: 0 0 8px;
+    color: #e8c84a;
+    font-size: 20px;
+}
+
+.multimedia-card p {
+    margin: 0 0 16px;
+    color: #d3c8df;
+}
+
+.multimedia-card audio,
+.multimedia-card video {
+    display: block;
+    width: 100%;
+}
+
+.video-card {
+    grid-column: 1 / -1;
+}
+
+.video-card video {
+    max-height: 520px;
+    background-color: #08070c;
+}
+
+.cierre {
+    margin: 34px 0;
+    padding: 35px;
+    background-color: #352449;
+    text-align: center;
+}
+
+.cierre p {
+    margin: 8px 0;
+}
+
+.fecha {
+    color: #e8c84a;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.lugar {
+    color: #d3c8df;
+}
+
+.pie {
+    padding: 18px;
+    background-color: #0a0810;
+    color: #aaa0b5;
+    font-size: 14px;
+    text-align: center;
+}
+
+.pie p {
+    margin: 0;
+}
+
+.pie a {
+    color: #e8c84a;
+    text-decoration: none;
+}
+
+/* Tableta (hasta 768px) */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 36px;
+    }
+
+    h1 span {
+        font-size: 18px;
+        letter-spacing: 3px;
+    }
+
+    .detalles-programa {
+        flex-direction: column;
+    }
+
+    .multimedia-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .video-card {
+        grid-column: auto;
+    }
+
+    .presentacion,
+    .seccion,
+    .cierre {
+        padding: 24px 18px;
+    }
+}
+
+/* Celular (hasta 480px) */
+@media (max-width: 480px) {
+    body {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h1 span {
+        font-size: 15px;
+        letter-spacing: 2px;
+    }
+
+    .navegacion a {
+        display: inline-block;
+        margin: 6px 10px;
+    }
+
+    .presentacion h2,
+    .seccion h2,
+    .cierre h2 {
+        font-size: 24px;
+    }
+}
